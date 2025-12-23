@@ -80,4 +80,6 @@ void lru_init(struct lru *lru, int max);
 }
 #endif
 
+uint32_t drv_get_inode(int dmabuf_fd);
+
 #endif
