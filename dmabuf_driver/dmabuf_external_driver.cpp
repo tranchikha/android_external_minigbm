@@ -14,6 +14,7 @@ struct backend dmabuf_backend = {
 	.bo_create = dmabuf_bo_create,
 	.bo_destroy = dmabuf_bo_destroy,
 	.bo_import = dmabuf_bo_import,
+	.bo_export = drv_prime_bo_export,
 	.bo_map = dmabuf_bo_map,
 	.bo_unmap = dmabuf_bo_unmap,
 	.bo_flush = dmabuf_bo_flush,
