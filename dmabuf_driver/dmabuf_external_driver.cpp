@@ -2,6 +2,7 @@
 
 #include "drv_priv.h"
 #include "util.h"
+#include "drv_helpers.h"
 
 #ifdef __cplusplus
 extern "C" {
